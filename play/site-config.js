@@ -2,11 +2,11 @@
   const domain = location.hostname.replace("www.", "");
 
   const site = {
-        "d1": "/23395801516/finarena.in_d1",
-        "d2": "/23395801516/finarena.in_d2",
-        "d3": "/23395801516/finarena.in_d3",
-        "reward": "/23395801516/finarena.in_reward",
-        "inter": "/23395801516/finarena.in_inter",
+        "d1": "/23395801516/finlegends.tech_d1",
+        "d2": "/23395801516/finlegends.tech_d2",
+        "d3": "/23395801516/finlegends.tech_d3",
+        "reward": "/23395801516/finlegends.tech_reward",
+        "inter": "/23395801516/finlegends.tech_inter",
         "gtag": "G-4R2W0RNNG5",
         "conversion": "AW-18079014570/upnmCNrBq5kcEKq936xD",
         "gam": "AW-18079014570"
